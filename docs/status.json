@@ -1,21 +1,21 @@
 {
- "last_run_utc": "2026-12-09T18:10:07+00:00",
+ "last_run_utc": "2026-12-10T07:45:42+00:00",
  "event": "schedule",
- "run_id": "48370474779",
+ "run_id": "48498411140",
  "rows": [
   {
-   "ts": "2026-12-09T18:10:07+00:00",
+   "ts": "2026-12-10T07:45:42+00:00",
    "event": "schedule",
-   "run_id": "48370474779",
+   "run_id": "48498411140",
    "url": "https://contactform7.com/contact/",
    "expected": "OK",
    "actual": "OK",
    "match": true
   },
   {
-   "ts": "2026-12-09T18:10:07+00:00",
+   "ts": "2026-12-10T07:45:42+00:00",
    "event": "schedule",
-   "run_id": "48370474779",
+   "run_id": "48498411140",
    "url": "https://wordpress.org/",
    "expected": "FAIL_contact_form_missing",
    "actual": "FAIL_contact_form_missing",
