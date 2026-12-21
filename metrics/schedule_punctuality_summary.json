@@ -1,12 +1,12 @@
 {
- "scheduled_runs": 826,
- "slots_in_span": 2687,
- "missed_slots": 1861,
+ "scheduled_runs": 827,
+ "slots_in_span": 2703,
+ "missed_slots": 1876,
  "delay_min_median": 13.8,
  "delay_min_p90": 28.0,
  "delay_min_max": 29.9,
  "span_utc": [
   "2026-10-26T15:00:00+00:00",
-  "2026-12-21T14:00:00+00:00"
+  "2026-12-21T22:00:00+00:00"
  ]
 }
